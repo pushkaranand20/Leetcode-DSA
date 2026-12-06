@@ -2055,5 +2055,352 @@
     ],
     "problem_url": "https://leetcode.com/problems/find-the-duplicate-number/",
     "path": "solutions/Two-Pointers/find-the-duplicate-number/submission-1010082968.cpp"
+  },
+  "1018970039": {
+    "submission_id": "1018970039",
+    "title": "Longest Palindromic Substring",
+    "title_slug": "longest-palindromic-substring",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1691818135,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Two Pointers",
+      "String",
+      "Dynamic Programming",
+      "Manacher"
+    ],
+    "problem_url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "path": "solutions/Two-Pointers/longest-palindromic-substring/submission-1018970039.cpp"
+  },
+  "530185031": {
+    "submission_id": "530185031",
+    "title": "Find the Difference",
+    "title_slug": "find-the-difference",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1627572439,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Hash Table",
+      "String",
+      "Bit Manipulation",
+      "Sorting"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-the-difference/",
+    "path": "solutions/Needs-Review/find-the-difference/submission-530185031.cpp"
+  },
+  "966588983": {
+    "submission_id": "966588983",
+    "title": "Binary Tree Level Order Traversal",
+    "title_slug": "binary-tree-level-order-traversal",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686224963,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-level-order-traversal/submission-966588983.cpp"
+  },
+  "967207085": {
+    "submission_id": "967207085",
+    "title": "Maximum Depth of Binary Tree",
+    "title_slug": "maximum-depth-of-binary-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686295699,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "path": "solutions/Graph-BFS-DFS/maximum-depth-of-binary-tree/submission-967207085.cpp"
+  },
+  "987587434": {
+    "submission_id": "987587434",
+    "title": "Search a 2D Matrix",
+    "title_slug": "search-a-2d-matrix",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1688628955,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search",
+      "Matrix"
+    ],
+    "problem_url": "https://leetcode.com/problems/search-a-2d-matrix/",
+    "path": "solutions/Binary-Search/search-a-2d-matrix/submission-987587434.cpp"
+  },
+  "1005137809": {
+    "submission_id": "1005137809",
+    "title": "Pow(x, n)",
+    "title_slug": "powx-n",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1690443776,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Math",
+      "Recursion"
+    ],
+    "problem_url": "https://leetcode.com/problems/powx-n/",
+    "path": "solutions/Needs-Review/powx-n/submission-1005137809.cpp"
+  },
+  "1009455766": {
+    "submission_id": "1009455766",
+    "title": "Kth Largest Element in an Array",
+    "title_slug": "kth-largest-element-in-an-array",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1690901098,
+    "primary_pattern": "Heap-and-Top-K",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Divide and Conquer",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Quickselect"
+    ],
+    "problem_url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "path": "solutions/Heap-and-Top-K/kth-largest-element-in-an-array/submission-1009455766.cpp"
+  },
+  "1009458681": {
+    "submission_id": "1009458681",
+    "title": "Kth Largest Element in an Array",
+    "title_slug": "kth-largest-element-in-an-array",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1690901323,
+    "primary_pattern": "Heap-and-Top-K",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Divide and Conquer",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Quickselect"
+    ],
+    "problem_url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "path": "solutions/Heap-and-Top-K/kth-largest-element-in-an-array/submission-1009458681.cpp"
+  },
+  "1672388826": {
+    "submission_id": "1672388826",
+    "title": "Rotate Array",
+    "title_slug": "rotate-array",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1750576933,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Math",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/rotate-array/",
+    "path": "solutions/Two-Pointers/rotate-array/submission-1672388826.cpp"
+  },
+  "972931915": {
+    "submission_id": "972931915",
+    "title": "Burst Balloons",
+    "title_slug": "burst-balloons",
+    "difficulty": "Hard",
+    "language": "cpp",
+    "timestamp": 1686946954,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "problem_url": "https://leetcode.com/problems/burst-balloons/",
+    "path": "solutions/Dynamic-Programming/burst-balloons/submission-972931915.cpp"
+  },
+  "972932484": {
+    "submission_id": "972932484",
+    "title": "Burst Balloons",
+    "title_slug": "burst-balloons",
+    "difficulty": "Hard",
+    "language": "cpp",
+    "timestamp": 1686947014,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "problem_url": "https://leetcode.com/problems/burst-balloons/",
+    "path": "solutions/Dynamic-Programming/burst-balloons/submission-972932484.cpp"
+  },
+  "527108051": {
+    "submission_id": "527108051",
+    "title": "Subtract the Product and Sum of Digits of an Integer",
+    "title_slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1627053021,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Math"
+    ],
+    "problem_url": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
+    "path": "solutions/Needs-Review/subtract-the-product-and-sum-of-digits-of-an-integer/submission-527108051.cpp"
+  },
+  "1010863964": {
+    "submission_id": "1010863964",
+    "title": "Fibonacci Number",
+    "title_slug": "fibonacci-number",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1691039344,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Recursion",
+      "Memoization"
+    ],
+    "problem_url": "https://leetcode.com/problems/fibonacci-number/",
+    "path": "solutions/Dynamic-Programming/fibonacci-number/submission-1010863964.cpp"
+  },
+  "1010866295": {
+    "submission_id": "1010866295",
+    "title": "Fibonacci Number",
+    "title_slug": "fibonacci-number",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1691039555,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Recursion",
+      "Memoization"
+    ],
+    "problem_url": "https://leetcode.com/problems/fibonacci-number/",
+    "path": "solutions/Dynamic-Programming/fibonacci-number/submission-1010866295.cpp"
+  },
+  "1010868628": {
+    "submission_id": "1010868628",
+    "title": "Fibonacci Number",
+    "title_slug": "fibonacci-number",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1691039761,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Recursion",
+      "Memoization"
+    ],
+    "problem_url": "https://leetcode.com/problems/fibonacci-number/",
+    "path": "solutions/Dynamic-Programming/fibonacci-number/submission-1010868628.cpp"
+  },
+  "970056338": {
+    "submission_id": "970056338",
+    "title": "Climbing Stairs",
+    "title_slug": "climbing-stairs",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686635240,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Memoization"
+    ],
+    "problem_url": "https://leetcode.com/problems/climbing-stairs/",
+    "path": "solutions/Dynamic-Programming/climbing-stairs/submission-970056338.cpp"
+  },
+  "970057593": {
+    "submission_id": "970057593",
+    "title": "Climbing Stairs",
+    "title_slug": "climbing-stairs",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686635347,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Memoization"
+    ],
+    "problem_url": "https://leetcode.com/problems/climbing-stairs/",
+    "path": "solutions/Dynamic-Programming/climbing-stairs/submission-970057593.cpp"
+  },
+  "970058595": {
+    "submission_id": "970058595",
+    "title": "Climbing Stairs",
+    "title_slug": "climbing-stairs",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686635427,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Memoization"
+    ],
+    "problem_url": "https://leetcode.com/problems/climbing-stairs/",
+    "path": "solutions/Dynamic-Programming/climbing-stairs/submission-970058595.cpp"
   }
 }
