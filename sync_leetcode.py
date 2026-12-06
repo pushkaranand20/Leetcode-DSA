@@ -130,6 +130,13 @@ def classify(title, statement, code, tags):
     fallback = rule_based_classify(title, statement, code, tags)
     api_key = os.getenv("OPENAI_API_KEY", "").strip()
     if not api_key:
+        # A keyword-only guess is not strong enough to assign a final folder.
+        # Keep the candidate as a secondary hint and send the item to review.
+        candidate = fallback["primary_pattern"]
+        if candidate != "Needs-Review":
+            fallback["secondary_patterns"] = [candidate]
+        fallback["primary_pattern"] = "Needs-Review"
+        fallback["reason"] = "OpenAI key unavailable; rule-based candidate requires manual review."
         return fallback
     payload = {
         "allowed_patterns": PATTERNS,
