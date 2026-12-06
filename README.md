@@ -69,11 +69,11 @@ Leetcode-DSA/
 └── README.md
 ```
 
-The example paths illustrate the intended layout. The sync process should preserve existing repository content and should not move or overwrite existing solutions without an explicit migration.
+The current importer uses unnumbered pattern directory names under `solutions/`, with each accepted attempt stored as `submission-<id>.<ext>`. Existing files are not overwritten. The generated `SOLUTIONS.md` is a catalogue; this human-written README is preserved.
 
 ## Submission metadata
 
-The sync process should maintain a machine-readable index (for example, `metadata/submissions.json`). Each imported submission should record, when available:
+The sync process maintains `sync/metadata.json` (submission records) and `sync/state.json` (deduplication/checkpoint state). Each imported submission should record, when available:
 
 - LeetCode submission ID (the deduplication key)
 - Problem title, slug and URL
@@ -87,9 +87,9 @@ The sync process should maintain a machine-readable index (for example, `metadat
 
 If the same problem has multiple distinct accepted submissions, retain them as separate records/files rather than silently replacing one with another. Do not store session cookies, API keys, access tokens or other credentials in metadata.
 
-## Automated synchronisation (planned)
+## Automated synchronisation
 
-The intended automation uses GitHub Actions:
+The repository includes a GitHub Actions workflow at `.github/workflows/leetcode-sync.yml`:
 
 1. **Initial backfill:** import all previously accepted submissions that LeetCode makes retrievable for the account.
 2. **Daily sync:** check for newly accepted submissions every night at **11:30 PM India time (`Asia/Kolkata`)**.
@@ -97,7 +97,7 @@ The intended automation uses GitHub Actions:
 4. **Infer the pattern:** analyse both the problem statement and submitted solution. Use LeetCode tags only as supporting evidence.
 5. **Fallback:** if the LLM classifier is unavailable, use a rule-based classifier. Send uncertain cases to `20-Needs-Review/` rather than pretending the classification is certain.
 6. **Deduplicate:** track submission IDs and sync checkpoints so reruns do not create duplicate imports.
-7. **Resume safely:** persist progress during historical backfill so an interrupted run can continue.
+7. **Retry failures:** failed individual submissions are left out of the successful-ID checkpoint and retried on a later run.
 8. **Commit changes:** commit only newly added or intentionally updated files and metadata. A run with no changes should not create an empty commit.
 
 The initial backfill is limited to submissions that can actually be retrieved from LeetCode. Availability and history depth may depend on LeetCode's current interfaces and account access.
