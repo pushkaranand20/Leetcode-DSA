@@ -71,16 +71,74 @@ class LeetCodeClient:
             "User-Agent": "Mozilla/5.0 LeetCode-DSA-sync",
         })
 
-    def history(self, offset):
-        response = self.session.get(
-            BASE + "/api/submissions/",
-            params={"offset": offset, "limit": PAGE_SIZE}, timeout=30,
-        )
-        response.raise_for_status()
-        data = response.json()
-        if "submissions_dump" not in data:
-            raise RuntimeError("Unexpected LeetCode submissions-history response")
-        return data
+    def solved_questions(self):
+        """Return every problem marked solved in the authenticated account."""
+        query = """query userProgressQuestionList($filters: UserProgressQuestionListInput) {
+          userProgressQuestionList(filters: $filters) {
+            totalNum
+            questions { title titleSlug difficulty frontendId numSubmitted }
+          }
+        }"""
+        skip = 0
+        collected = []
+        while True:
+            data = self.graphql(query, {"filters": {
+                "questionStatus": "SOLVED", "skip": skip, "limit": 50,
+                "sortOrder": "DESCENDING", "sortField": "NUM_SUBMITTED",
+            }})
+            result = data.get("userProgressQuestionList")
+            if result is None:
+                raise RuntimeError("LeetCode did not return the authenticated solved-problem list")
+            batch = result.get("questions") or []
+            if not batch:
+                break
+            collected.extend(batch)
+            skip += len(batch)
+            if skip >= int(result.get("totalNum") or 0):
+                break
+            time.sleep(0.15)
+        return collected
+
+    def submissions_for_question(self, title_slug):
+        """Fetch the full paginated submission history for one solved problem."""
+        query = """query submissionList(
+          $offset: Int!, $limit: Int!, $lastKey: String, $questionSlug: String!,
+          $lang: Int, $status: Int
+        ) {
+          questionSubmissionList(
+            offset: $offset, limit: $limit, lastKey: $lastKey,
+            questionSlug: $questionSlug, lang: $lang, status: $status
+          ) {
+            lastKey
+            hasNext
+            submissions {
+              id title titleSlug status statusDisplay lang langName timestamp
+            }
+          }
+        }"""
+        offset = 0
+        last_key = None
+        collected = []
+        while True:
+            data = self.graphql(query, {
+                "offset": offset, "limit": PAGE_SIZE,
+                "lastKey": last_key, "questionSlug": title_slug,
+                "lang": None, "status": None,
+            })
+            result = data.get("questionSubmissionList")
+            if result is None:
+                raise RuntimeError("LeetCode did not return submission history for " + title_slug)
+            batch = result.get("submissions") or []
+            collected.extend(batch)
+            if not result.get("hasNext") or not batch:
+                break
+            next_key = result.get("lastKey")
+            if next_key == last_key and next_key is not None:
+                raise RuntimeError("LeetCode submission-history pagination did not advance")
+            last_key = next_key
+            offset += len(batch)
+            time.sleep(0.15)
+        return collected
 
     def graphql(self, query, variables):
         response = self.session.post(
@@ -232,27 +290,23 @@ def main():
     known = {str(value) for value in state.get("known_submission_ids", [])} | set(metadata)
 
     pending = []
-    offset = 0
+    solved = client.solved_questions()
     pages = 0
-    while True:
-        page = client.history(offset)
-        items = page.get("submissions_dump", [])
-        if not items:
-            break
-        page_ids = {str(item.get("id")) for item in items if item.get("id") is not None}
-        if page_ids and page_ids.issubset(known):
-            break
+    for problem in solved:
+        title_slug = problem.get("titleSlug")
+        if not title_slug:
+            continue
+        items = client.submissions_for_question(title_slug)
+        pages += 1
         for item in items:
             submission_id = str(item.get("id", ""))
-            if submission_id and submission_id not in known and item.get("status_display") == "Accepted":
+            if submission_id and submission_id not in known and item.get("statusDisplay") == "Accepted":
+                # Keep the problem slug from the authenticated progress list as a fallback.
+                item["title_slug"] = title_slug
                 pending.append(item)
-        pages += 1
-        if not page.get("has_next"):
-            break
-        offset += len(items)
-        time.sleep(0.2)
+        time.sleep(0.15)
 
-    print("New accepted submissions:", len(pending), "| history pages scanned:", pages)
+    print("New accepted submissions:", len(pending), "| solved problems scanned:", pages)
     failed_ids = []
     for summary in reversed(pending):
         submission_id = str(summary["id"])
