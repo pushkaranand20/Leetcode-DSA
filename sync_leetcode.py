@@ -153,7 +153,7 @@ class LeetCodeClient:
     def submission_details(self, submission_id):
         query = """query submissionDetails($submissionId:Int!){
           submissionDetails(submissionId:$submissionId){
-            code lang timestamp statusCode question{title titleSlug questionId}
+            code lang { name } timestamp statusCode question{title titleSlug questionId}
           }
         }"""
         details = self.graphql(query, {"submissionId": int(submission_id)}).get("submissionDetails")
@@ -318,7 +318,10 @@ def main():
             title = question.get("title") or summary.get("title") or question_slug
             tags = [tag.get("name", "") for tag in question.get("topicTags", [])]
             source = details["code"]
-            language = details.get("lang") or summary.get("lang") or "unknown"
+            detail_language = details.get("lang")
+            if isinstance(detail_language, dict):
+                detail_language = detail_language.get("name")
+            language = detail_language or summary.get("lang") or "unknown"
             classification = classify(title, clean(question.get("content", "")), source, tags)
 
             extension = EXT.get(language.lower(), slug(language))
