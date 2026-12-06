@@ -184,7 +184,25 @@ def rule_based_classify(title, statement, code, tags):
     }
 
 
+def openai_http_error_message(response):
+    """Return a bounded API error description without request headers or secrets."""
+    message = ""
+    try:
+        body = response.json()
+        error = body.get("error", {}) if isinstance(body, dict) else {}
+        if isinstance(error, dict):
+            message = str(error.get("message") or error.get("type") or error.get("code") or "")
+        elif error:
+            message = str(error)
+    except (ValueError, TypeError):
+        message = ""
+    if not message:
+        message = re.sub(r"\\s+", " ", response.text or "").strip()
+    return "HTTP " + str(response.status_code) + " - " + (message[:350] or "No error details returned")
+
+
 def classify(title, statement, code, tags):
+
     fallback = rule_based_classify(title, statement, code, tags)
     api_key = os.getenv("OPENAI_API_KEY", "").strip()
     if not api_key:
@@ -211,20 +229,37 @@ def classify(title, statement, code, tags):
         ),
     }
     try:
-        response = requests.post(
-            "https://api.openai.com/v1/chat/completions",
-            headers={"Authorization": "Bearer " + api_key},
-            json={
-                "model": os.getenv("OPENAI_MODEL", "gpt-4.1-mini"),
-                "temperature": 0,
-                "response_format": {"type": "json_object"},
-                "messages": [
-                    {"role": "system", "content": "You are an expert algorithmic-pattern analyst. Return JSON only."},
-                    {"role": "user", "content": json.dumps(payload)},
-                ],
-            }, timeout=60,
-        )
-        response.raise_for_status()
+        response = None
+        for attempt in range(3):
+            response = requests.post(
+                "https://api.openai.com/v1/chat/completions",
+                headers={"Authorization": "Bearer " + api_key},
+                json={
+                    "model": os.getenv("OPENAI_MODEL", "gpt-4.1-mini"),
+                    "temperature": 0,
+                    "response_format": {"type": "json_object"},
+                    "messages": [
+                        {"role": "system", "content": "You are an expert algorithmic-pattern analyst. Return JSON only."},
+                        {"role": "user", "content": json.dumps(payload)},
+                    ],
+                }, timeout=60,
+            )
+            if response.status_code not in (429, 500, 502, 503, 504):
+                break
+            if attempt < 2:
+                retry_after = response.headers.get("Retry-After", "")
+                try:
+                    delay = min(30, max(1, int(float(retry_after))))
+                except (TypeError, ValueError):
+                    delay = 2 ** attempt
+                print("OpenAI temporary error:", openai_http_error_message(response),
+                      "| retrying in", delay, "seconds")
+                time.sleep(delay)
+        if response is None:
+            raise RuntimeError("OpenAI request did not execute")
+        if not response.ok:
+            print("OpenAI classification failed:", openai_http_error_message(response))
+            return fallback
         result = json.loads(response.json()["choices"][0]["message"]["content"])
         primary = result.get("primary_pattern")
         if primary not in PATTERNS:
@@ -240,8 +275,11 @@ def classify(title, statement, code, tags):
             "primary_pattern": primary, "secondary_patterns": secondary,
             "confidence": confidence, "reason": str(result.get("reason", ""))[:500],
         }
-    except Exception as error:
-        print("OpenAI classification unavailable; using rule fallback:", type(error).__name__)
+    except requests.RequestException as error:
+        print("OpenAI network/request failure; using rule fallback:", type(error).__name__)
+        return fallback
+    except (ValueError, KeyError, TypeError) as error:
+        print("OpenAI response parsing failure; using rule fallback:", type(error).__name__)
         return fallback
 
 
@@ -281,7 +319,62 @@ def render_solution_index(metadata):
     return "\n".join(rows)
 
 
+def reclassify_existing(client, metadata):
+    """Re-run AI classification for files previously placed by the rule fallback."""
+    fallback_reasons = {
+        "No reliable rule-based match.",
+        "Rule-based keyword fallback; verify against implementation.",
+        "OpenAI key unavailable; rule-based candidate requires manual review.",
+    }
+    candidates = [
+        (submission_id, item) for submission_id, item in metadata.items()
+        if item.get("classification_reason") in fallback_reasons
+    ]
+    print("Previously fallback-classified submissions to recheck:", len(candidates))
+    updated = 0
+    for submission_id, item in candidates:
+        source_path = Path(item.get("path", ""))
+        if not source_path.is_file():
+            print("Reclassification skipped; source file missing:", submission_id)
+            continue
+        try:
+            source = source_path.read_text(encoding="utf-8")
+            question_slug = item.get("title_slug", "")
+            question = client.question(question_slug)
+            title = question.get("title") or item.get("title") or question_slug
+            tags = [tag.get("name", "") for tag in question.get("topicTags", [])]
+            result = classify(title, clean(question.get("content", "")), source, tags)
+            if result.get("reason") in fallback_reasons:
+                continue
+            language = str(item.get("language", "unknown")).lower()
+            extension = EXT.get(language, slug(language))
+            target = (
+                Path("solutions") / result["primary_pattern"] / slug(question_slug)
+                / ("submission-" + str(submission_id) + "." + extension)
+            )
+            if target != source_path:
+                if target.exists():
+                    print("Reclassification path conflict; preserving source:", submission_id)
+                    continue
+                target.parent.mkdir(parents=True, exist_ok=True)
+                source_path.replace(target)
+            item["primary_pattern"] = result["primary_pattern"]
+            item["secondary_patterns"] = result["secondary_patterns"]
+            item["confidence"] = result["confidence"]
+            item["classification_reason"] = result["reason"]
+            item["leetcode_tags"] = tags
+            item["path"] = target.as_posix()
+            updated += 1
+            print("Reclassified:", title, "=>", target)
+            time.sleep(0.75)
+        except Exception as error:
+            print("Reclassification deferred:", submission_id, type(error).__name__)
+    print("Existing submissions reclassified:", updated)
+    return updated
+
+
 def main():
+
     client = LeetCodeClient()
     state_path = Path("sync/state.json")
     metadata_path = Path("sync/metadata.json")
@@ -353,6 +446,8 @@ def main():
         except Exception as error:
             failed_ids.append(submission_id)
             print("Submission deferred for retry:", submission_id, type(error).__name__)
+
+    reclassify_existing(client, metadata)
 
     Path("sync").mkdir(exist_ok=True)
     state["known_submission_ids"] = sorted(
