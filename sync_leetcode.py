@@ -47,8 +47,8 @@ RULES = [
 
 
 def clean(value):
-    value = re.sub(r"<(script|style).*?>.*?</\\1>", " ", value or "", flags=re.I | re.S)
-    return re.sub(r"\\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value))).strip()
+    value = re.sub(r"<(script|style).*?>.*?</\1>", " ", value or "", flags=re.I | re.S)
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value))).strip()
 
 
 def slug(value):
