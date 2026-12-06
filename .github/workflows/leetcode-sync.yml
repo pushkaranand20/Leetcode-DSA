@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Always fetch the current main branch, avoiding stale event SHAs.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
