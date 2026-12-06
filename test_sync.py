@@ -47,5 +47,40 @@ class SyncHelpersTest(unittest.TestCase):
         self.assertIn("Tracked accepted submissions: **1**", rendered)
 
 
+    def test_solved_questions_uses_graphql_progress_query(self):
+        client = sync.LeetCodeClient.__new__(sync.LeetCodeClient)
+        calls = []
+        def fake_graphql(query, variables):
+            calls.append(variables)
+            return {"userProgressQuestionList": {
+                "totalNum": 1,
+                "questions": [{"title": "Two Sum", "titleSlug": "two-sum"}],
+            }}
+        client.graphql = fake_graphql
+        result = client.solved_questions()
+        self.assertEqual(result[0]["titleSlug"], "two-sum")
+        self.assertEqual(calls[0]["filters"]["questionStatus"], "SOLVED")
+
+    def test_submissions_for_question_paginates_graphql_history(self):
+        client = sync.LeetCodeClient.__new__(sync.LeetCodeClient)
+        calls = []
+        def fake_graphql(query, variables):
+            calls.append(variables)
+            if len(calls) == 1:
+                return {"questionSubmissionList": {
+                    "lastKey": "cursor-1", "hasNext": True,
+                    "submissions": [{"id": 101, "statusDisplay": "Accepted"}],
+                }}
+            return {"questionSubmissionList": {
+                "lastKey": "cursor-1", "hasNext": False,
+                "submissions": [{"id": 102, "statusDisplay": "Accepted"}],
+            }}
+        client.graphql = fake_graphql
+        result = client.submissions_for_question("two-sum")
+        self.assertEqual([item["id"] for item in result], [101, 102])
+        self.assertEqual(calls[1]["lastKey"], "cursor-1")
+        self.assertEqual(calls[1]["questionSlug"], "two-sum")
+
+
 if __name__ == "__main__":
     unittest.main()
