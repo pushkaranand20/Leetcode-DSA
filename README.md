@@ -21,26 +21,26 @@ The initial pattern taxonomy is:
 
 | Folder | What belongs here |
 |---|---|
-| `01-Arrays-and-Hashing/` | Array traversal, frequency maps, sets, indexing and hashing when these are the central technique |
-| `02-Two-Pointers/` | Opposing pointers, same-direction pointers and in-place pointer-based scans |
-| `03-Sliding-Window/` | Fixed- and variable-size windows over contiguous ranges |
-| `04-Prefix-Sum-and-Difference-Array/` | Prefix/suffix aggregates, range sums and difference arrays |
-| `05-Fast-and-Slow-Pointers/` | Cycle detection and linked-structure pointer-speed techniques |
-| `06-Binary-Search/` | Search in sorted spaces, boundary search and binary search on the answer |
-| `07-Monotonic-Stack-and-Queue/` | Monotonic structures, next/previous greater-or-smaller and window extrema |
-| `08-Intervals/` | Merging, inserting, scheduling and reasoning over ranges |
-| `09-Linked-List/` | Linked-list manipulation where pointer structure is the main focus |
-| `10-Trees-and-BST/` | Tree traversals, recursion, BST properties and tree construction |
-| `11-Backtracking/` | Recursive search over choices, combinations, permutations and constraint pruning |
-| `12-Heap-and-Top-K/` | Priority queues, streaming extrema and top-k selection |
-| `13-Greedy/` | Locally optimal decisions supported by a correctness argument |
-| `14-Graphs-BFS-DFS/` | Graph traversal, connected components, shortest paths in unweighted graphs and grid traversal |
-| `15-Topological-Sort-and-Union-Find/` | Dependency ordering, disjoint sets and connectivity |
-| `16-Dynamic-Programming/` | Memoization, tabulation, state transitions and optimisation over subproblems |
-| `17-Tries/` | Prefix trees and trie-based string lookup |
-| `18-Bit-Manipulation/` | Bit masks, shifts, XOR and bitwise state |
-| `19-Math-and-Geometry/` | Number theory, arithmetic, combinatorics and geometric reasoning |
-| `20-Needs-Review/` | Low-confidence or ambiguous classifications awaiting manual review |
+| `solutions/Arrays-and-Hashing/` | Array traversal, frequency maps, sets, indexing and hashing when central |
+| `solutions/Two-Pointers/` | Opposing pointers, same-direction pointers and in-place scans |
+| `solutions/Sliding-Window/` | Fixed- and variable-size windows over contiguous ranges |
+| `solutions/Prefix-Sum-and-Difference-Array/` | Prefix/suffix aggregates, range sums and difference arrays |
+| `solutions/Fast-and-Slow-Pointers/` | Cycle detection and pointer-speed techniques |
+| `solutions/Binary-Search/` | Sorted-space search, boundary search and binary search on the answer |
+| `solutions/Monotonic-Stack-and-Queue/` | Monotonic structures and next/previous greater-or-smaller |
+| `solutions/Intervals/` | Merging, inserting, scheduling and reasoning over ranges |
+| `solutions/Linked-List/` | Linked-list manipulation where pointer structure is central |
+| `solutions/Tree-Traversal-and-BST/` | Tree traversals, recursion, BST properties and tree construction |
+| `solutions/Backtracking/` | Recursive search over choices, combinations and permutations |
+| `solutions/Heap-and-Top-K/` | Priority queues, streaming extrema and top-k selection |
+| `solutions/Greedy/` | Locally optimal decisions supported by a correctness argument |
+| `solutions/Graph-BFS-DFS/` | Graph traversal, connected components and grid traversal |
+| `solutions/Topological-Sort-and-Union-Find/` | Dependency ordering, disjoint sets and connectivity |
+| `solutions/Dynamic-Programming/` | Memoization, tabulation, state transitions and optimisation |
+| `solutions/Trie/` | Prefix trees and trie-based string lookup |
+| `solutions/Bit-Manipulation/` | Bit masks, shifts, XOR and bitwise state |
+| `solutions/Math-and-Geometry/` | Number theory, arithmetic, combinatorics and geometric reasoning |
+| `solutions/Needs-Review/` | Low-confidence or ambiguous classifications awaiting manual review |
 
 This taxonomy can evolve. If a solution uses multiple techniques, the classifier selects the technique that most directly explains the submitted algorithm's core logic and records the others as secondary patterns. A problem is not classified from its title alone.
 
