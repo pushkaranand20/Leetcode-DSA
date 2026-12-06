@@ -71,8 +71,8 @@ class SyncHelpersTest(unittest.TestCase):
             def json(self):
                 return {"error": {"message": "Invalid API key"}}
         output = StringIO()
-        with patch.dict("os.environ", {"OPENAI_API_KEY": "test-secret"}), \\
-             patch.object(sync.requests, "post", return_value=FakeResponse()), \\
+        with patch.dict("os.environ", {"OPENAI_API_KEY": "test-secret"}), \
+             patch.object(sync.requests, "post", return_value=FakeResponse()), \
              redirect_stdout(output):
             result = sync.classify("Unusual Puzzle", "A novel constraint.", "def solve(): pass", [])
         self.assertEqual(result["primary_pattern"], "Needs-Review")
@@ -93,8 +93,8 @@ class SyncHelpersTest(unittest.TestCase):
         success = FakeResponse(200, {"choices": [{"message": {"content": (
             '{"primary_pattern":"Two-Pointers","secondary_patterns":[],"confidence":0.9,"reason":"Two indices move inward."}'
         )}}]})
-        with patch.dict("os.environ", {"OPENAI_API_KEY": "test-secret"}), \\
-             patch.object(sync.requests, "post", side_effect=[temporary, success]) as post, \\
+        with patch.dict("os.environ", {"OPENAI_API_KEY": "test-secret"}), \
+             patch.object(sync.requests, "post", side_effect=[temporary, success]) as post, \
              patch.object(sync.time, "sleep"):
             result = sync.classify(
                 "Container With Most Water",
