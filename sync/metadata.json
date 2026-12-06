@@ -1,0 +1,2059 @@
+{
+  "973843272": {
+    "submission_id": "973843272",
+    "title": "Number of Provinces",
+    "title_slug": "number-of-provinces",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1687067651,
+    "primary_pattern": "Topological-Sort-and-Union-Find",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Graph Theory"
+    ],
+    "problem_url": "https://leetcode.com/problems/number-of-provinces/",
+    "path": "solutions/Topological-Sort-and-Union-Find/number-of-provinces/submission-973843272.cpp"
+  },
+  "969391662": {
+    "submission_id": "969391662",
+    "title": "Construct Binary Search Tree from Preorder Traversal",
+    "title_slug": "construct-binary-search-tree-from-preorder-traversal",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686552797,
+    "primary_pattern": "Monotonic-Stack-and-Queue",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Stack",
+      "Tree",
+      "Binary Search Tree",
+      "Monotonic Stack",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+    "path": "solutions/Monotonic-Stack-and-Queue/construct-binary-search-tree-from-preorder-traversal/submission-969391662.cpp"
+  },
+  "1974578638": {
+    "submission_id": "1974578638",
+    "title": "Minimum Distance Between Three Equal Elements I",
+    "title_slug": "minimum-distance-between-three-equal-elements-i",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1775834954,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table"
+    ],
+    "problem_url": "https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/",
+    "path": "solutions/Needs-Review/minimum-distance-between-three-equal-elements-i/submission-1974578638.cpp"
+  },
+  "1975171049": {
+    "submission_id": "1975171049",
+    "title": "Minimum Distance Between Three Equal Elements II",
+    "title_slug": "minimum-distance-between-three-equal-elements-ii",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1775899931,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table"
+    ],
+    "problem_url": "https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/",
+    "path": "solutions/Needs-Review/minimum-distance-between-three-equal-elements-ii/submission-1975171049.cpp"
+  },
+  "1010468599": {
+    "submission_id": "1010468599",
+    "title": "Permutations",
+    "title_slug": "permutations",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1690996362,
+    "primary_pattern": "Backtracking",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Backtracking"
+    ],
+    "problem_url": "https://leetcode.com/problems/permutations/",
+    "path": "solutions/Backtracking/permutations/submission-1010468599.cpp"
+  },
+  "2027743775": {
+    "submission_id": "2027743775",
+    "title": "Maximum Total Subarray Value I",
+    "title_slug": "maximum-total-subarray-value-i",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1781023081,
+    "primary_pattern": "Greedy",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Greedy"
+    ],
+    "problem_url": "https://leetcode.com/problems/maximum-total-subarray-value-i/",
+    "path": "solutions/Greedy/maximum-total-subarray-value-i/submission-2027743775.cpp"
+  },
+  "989398903": {
+    "submission_id": "989398903",
+    "title": "Count and Say",
+    "title_slug": "count-and-say",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1688830435,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "String"
+    ],
+    "problem_url": "https://leetcode.com/problems/count-and-say/",
+    "path": "solutions/Needs-Review/count-and-say/submission-989398903.cpp"
+  },
+  "967391468": {
+    "submission_id": "967391468",
+    "title": "Binary Tree Maximum Path Sum",
+    "title_slug": "binary-tree-maximum-path-sum",
+    "difficulty": "Hard",
+    "language": "cpp",
+    "timestamp": 1686317231,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Dynamic Programming",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree",
+      "DP on Trees"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-maximum-path-sum/submission-967391468.cpp"
+  },
+  "1969720600": {
+    "submission_id": "1969720600",
+    "title": "Robot Return to Origin",
+    "title_slug": "robot-return-to-origin",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1775400510,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "String",
+      "Simulation"
+    ],
+    "problem_url": "https://leetcode.com/problems/robot-return-to-origin/",
+    "path": "solutions/Needs-Review/robot-return-to-origin/submission-1969720600.cpp"
+  },
+  "967979036": {
+    "submission_id": "967979036",
+    "title": "Symmetric Tree",
+    "title_slug": "symmetric-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686395600,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/symmetric-tree/",
+    "path": "solutions/Graph-BFS-DFS/symmetric-tree/submission-967979036.cpp"
+  },
+  "981498721": {
+    "submission_id": "981498721",
+    "title": "Search in Rotated Sorted Array",
+    "title_slug": "search-in-rotated-sorted-array",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1687944631,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search"
+    ],
+    "problem_url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "path": "solutions/Binary-Search/search-in-rotated-sorted-array/submission-981498721.cpp"
+  },
+  "1018663098": {
+    "submission_id": "1018663098",
+    "title": "Find Customer Referee",
+    "title_slug": "find-customer-referee",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691777723,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-customer-referee/",
+    "path": "solutions/Needs-Review/find-customer-referee/submission-1018663098.sql"
+  },
+  "1672436196": {
+    "submission_id": "1672436196",
+    "title": "Max Consecutive Ones",
+    "title_slug": "max-consecutive-ones",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1750580413,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array"
+    ],
+    "problem_url": "https://leetcode.com/problems/max-consecutive-ones/",
+    "path": "solutions/Needs-Review/max-consecutive-ones/submission-1672436196.cpp"
+  },
+  "1010276351": {
+    "submission_id": "1010276351",
+    "title": "Subsets",
+    "title_slug": "subsets",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1690982053,
+    "primary_pattern": "Backtracking",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Backtracking",
+      "Bit Manipulation"
+    ],
+    "problem_url": "https://leetcode.com/problems/subsets/",
+    "path": "solutions/Backtracking/subsets/submission-1010276351.cpp"
+  },
+  "969591904": {
+    "submission_id": "969591904",
+    "title": "Two Sum IV - Input is a BST",
+    "title_slug": "two-sum-iv-input-is-a-bst",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686574415,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Hash Table",
+      "Two Pointers",
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+    "path": "solutions/Two-Pointers/two-sum-iv-input-is-a-bst/submission-969591904.cpp"
+  },
+  "1018672701": {
+    "submission_id": "1018672701",
+    "title": "Article Views I",
+    "title_slug": "article-views-i",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691778396,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/article-views-i/",
+    "path": "solutions/Needs-Review/article-views-i/submission-1018672701.sql"
+  },
+  "969675334": {
+    "submission_id": "969675334",
+    "title": "Recover Binary Search Tree",
+    "title_slug": "recover-binary-search-tree",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686582480,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/recover-binary-search-tree/",
+    "path": "solutions/Binary-Search/recover-binary-search-tree/submission-969675334.cpp"
+  },
+  "1018669791": {
+    "submission_id": "1018669791",
+    "title": "Big Countries",
+    "title_slug": "big-countries",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691778197,
+    "primary_pattern": "Trie",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/big-countries/",
+    "path": "solutions/Trie/big-countries/submission-1018669791.sql"
+  },
+  "981634273": {
+    "submission_id": "981634273",
+    "title": "Find Smallest Letter Greater Than Target",
+    "title_slug": "find-smallest-letter-greater-than-target",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1687959763,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-smallest-letter-greater-than-target/",
+    "path": "solutions/Binary-Search/find-smallest-letter-greater-than-target/submission-981634273.cpp"
+  },
+  "968030893": {
+    "submission_id": "968030893",
+    "title": "Search in a Binary Search Tree",
+    "title_slug": "search-in-a-binary-search-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686402165,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+    "path": "solutions/Binary-Search/search-in-a-binary-search-tree/submission-968030893.cpp"
+  },
+  "1871211545": {
+    "submission_id": "1871211545",
+    "title": "Plus One",
+    "title_slug": "plus-one",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1767286331,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Math"
+    ],
+    "problem_url": "https://leetcode.com/problems/plus-one/",
+    "path": "solutions/Needs-Review/plus-one/submission-1871211545.cpp"
+  },
+  "1972941608": {
+    "submission_id": "1972941608",
+    "title": "Largest Odd Number in String",
+    "title_slug": "largest-odd-number-in-string",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1775675652,
+    "primary_pattern": "Greedy",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "String",
+      "Greedy"
+    ],
+    "problem_url": "https://leetcode.com/problems/largest-odd-number-in-string/",
+    "path": "solutions/Greedy/largest-odd-number-in-string/submission-1972941608.cpp"
+  },
+  "1978491807": {
+    "submission_id": "1978491807",
+    "title": "Check Whether Two Strings are Almost Equivalent",
+    "title_slug": "check-whether-two-strings-are-almost-equivalent",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1776186948,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "problem_url": "https://leetcode.com/problems/check-whether-two-strings-are-almost-equivalent/",
+    "path": "solutions/Needs-Review/check-whether-two-strings-are-almost-equivalent/submission-1978491807.cpp"
+  },
+  "1018727022": {
+    "submission_id": "1018727022",
+    "title": "Invalid Tweets",
+    "title_slug": "invalid-tweets",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691783082,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/invalid-tweets/",
+    "path": "solutions/Needs-Review/invalid-tweets/submission-1018727022.sql"
+  },
+  "1018728522": {
+    "submission_id": "1018728522",
+    "title": "Replace Employee ID With The Unique Identifier",
+    "title_slug": "replace-employee-id-with-the-unique-identifier",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691783222,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/",
+    "path": "solutions/Needs-Review/replace-employee-id-with-the-unique-identifier/submission-1018728522.sql"
+  },
+  "1978474239": {
+    "submission_id": "1978474239",
+    "title": "Buy Two Chocolates",
+    "title_slug": "buy-two-chocolates",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1776185895,
+    "primary_pattern": "Greedy",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ],
+    "problem_url": "https://leetcode.com/problems/buy-two-chocolates/",
+    "path": "solutions/Greedy/buy-two-chocolates/submission-1978474239.cpp"
+  },
+  "967368268": {
+    "submission_id": "967368268",
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "title_slug": "binary-tree-zigzag-level-order-traversal",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686314402,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-zigzag-level-order-traversal/submission-967368268.cpp"
+  },
+  "528597521": {
+    "submission_id": "528597521",
+    "title": "Number of Good Pairs",
+    "title_slug": "number-of-good-pairs",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1627308773,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Math",
+      "Counting"
+    ],
+    "problem_url": "https://leetcode.com/problems/number-of-good-pairs/",
+    "path": "solutions/Needs-Review/number-of-good-pairs/submission-528597521.cpp"
+  },
+  "968726892": {
+    "submission_id": "968726892",
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "title_slug": "lowest-common-ancestor-of-a-binary-search-tree",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686471796,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Search Tree",
+      "Binary Tree",
+      "Binary Lifting",
+      "Lowest Common Ancestor"
+    ],
+    "problem_url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+    "path": "solutions/Binary-Search/lowest-common-ancestor-of-a-binary-search-tree/submission-968726892.cpp"
+  },
+  "971816140": {
+    "submission_id": "971816140",
+    "title": "Shortest Common Supersequence ",
+    "title_slug": "shortest-common-supersequence",
+    "difficulty": "Hard",
+    "language": "cpp",
+    "timestamp": 1686826398,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "String",
+      "Dynamic Programming",
+      "Longest Common Subsequence"
+    ],
+    "problem_url": "https://leetcode.com/problems/shortest-common-supersequence/",
+    "path": "solutions/Dynamic-Programming/shortest-common-supersequence/submission-971816140.cpp"
+  },
+  "976927266": {
+    "submission_id": "976927266",
+    "title": "Top K Frequent Elements",
+    "title_slug": "top-k-frequent-elements",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1687419276,
+    "primary_pattern": "Heap-and-Top-K",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Divide and Conquer",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Bucket Sort",
+      "Counting",
+      "Quickselect"
+    ],
+    "problem_url": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "path": "solutions/Heap-and-Top-K/top-k-frequent-elements/submission-976927266.cpp"
+  },
+  "972970931": {
+    "submission_id": "972970931",
+    "title": "Count Square Submatrices with All Ones",
+    "title_slug": "count-square-submatrices-with-all-ones",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686951729,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "problem_url": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+    "path": "solutions/Dynamic-Programming/count-square-submatrices-with-all-ones/submission-972970931.cpp"
+  },
+  "651827353": {
+    "submission_id": "651827353",
+    "title": "Contains Duplicate",
+    "title_slug": "contains-duplicate",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1646212314,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ],
+    "problem_url": "https://leetcode.com/problems/contains-duplicate/",
+    "path": "solutions/Needs-Review/contains-duplicate/submission-651827353.cpp"
+  },
+  "968259897": {
+    "submission_id": "968259897",
+    "title": "Insert into a Binary Search Tree",
+    "title_slug": "insert-into-a-binary-search-tree",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686419042,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+    "path": "solutions/Binary-Search/insert-into-a-binary-search-tree/submission-968259897.cpp"
+  },
+  "973888738": {
+    "submission_id": "973888738",
+    "title": "Rotting Oranges",
+    "title_slug": "rotting-oranges",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1687072590,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Breadth-First Search",
+      "Matrix"
+    ],
+    "problem_url": "https://leetcode.com/problems/rotting-oranges/",
+    "path": "solutions/Graph-BFS-DFS/rotting-oranges/submission-973888738.cpp"
+  },
+  "972672114": {
+    "submission_id": "972672114",
+    "title": "Number of Longest Increasing Subsequence",
+    "title_slug": "number-of-longest-increasing-subsequence",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686926744,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming",
+      "Binary Indexed Tree",
+      "Segment Tree",
+      "Longest Increasing Subsequence"
+    ],
+    "problem_url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/",
+    "path": "solutions/Dynamic-Programming/number-of-longest-increasing-subsequence/submission-972672114.cpp"
+  },
+  "733929459": {
+    "submission_id": "733929459",
+    "title": "Merge Sorted Array",
+    "title_slug": "merge-sorted-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1656472774,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers",
+      "Sorting"
+    ],
+    "problem_url": "https://leetcode.com/problems/merge-sorted-array/",
+    "path": "solutions/Two-Pointers/merge-sorted-array/submission-733929459.cpp"
+  },
+  "1018660104": {
+    "submission_id": "1018660104",
+    "title": "Recyclable and Low Fat Products",
+    "title_slug": "recyclable-and-low-fat-products",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691777513,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+    "path": "solutions/Needs-Review/recyclable-and-low-fat-products/submission-1018660104.sql"
+  },
+  "972505185": {
+    "submission_id": "972505185",
+    "title": "Longest Increasing Subsequence",
+    "title_slug": "longest-increasing-subsequence",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686909292,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search",
+      "Dynamic Programming",
+      "Longest Increasing Subsequence"
+    ],
+    "problem_url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+    "path": "solutions/Binary-Search/longest-increasing-subsequence/submission-972505185.cpp"
+  },
+  "967360298": {
+    "submission_id": "967360298",
+    "title": "Same Tree",
+    "title_slug": "same-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686313467,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/same-tree/",
+    "path": "solutions/Graph-BFS-DFS/same-tree/submission-967360298.cpp"
+  },
+  "1010407553": {
+    "submission_id": "1010407553",
+    "title": "Combination Sum",
+    "title_slug": "combination-sum",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1690992159,
+    "primary_pattern": "Backtracking",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Backtracking"
+    ],
+    "problem_url": "https://leetcode.com/problems/combination-sum/",
+    "path": "solutions/Backtracking/combination-sum/submission-1010407553.cpp"
+  },
+  "1018730485": {
+    "submission_id": "1018730485",
+    "title": "Product Sales Analysis I",
+    "title_slug": "product-sales-analysis-i",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691783422,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/product-sales-analysis-i/",
+    "path": "solutions/Needs-Review/product-sales-analysis-i/submission-1018730485.sql"
+  },
+  "528619097": {
+    "submission_id": "528619097",
+    "title": "How Many Numbers Are Smaller Than the Current Number",
+    "title_slug": "how-many-numbers-are-smaller-than-the-current-number",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1627311765,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Sorting",
+      "Counting Sort"
+    ],
+    "problem_url": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+    "path": "solutions/Needs-Review/how-many-numbers-are-smaller-than-the-current-number/submission-528619097.cpp"
+  },
+  "969506340": {
+    "submission_id": "969506340",
+    "title": "Binary Search Tree Iterator",
+    "title_slug": "binary-search-tree-iterator",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686565087,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Design",
+      "Binary Search Tree",
+      "Binary Tree",
+      "Iterator"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-search-tree-iterator/",
+    "path": "solutions/Binary-Search/binary-search-tree-iterator/submission-969506340.cpp"
+  },
+  "1970677082": {
+    "submission_id": "1970677082",
+    "title": "Walking Robot Simulation",
+    "title_slug": "walking-robot-simulation",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1775488932,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ],
+    "problem_url": "https://leetcode.com/problems/walking-robot-simulation/",
+    "path": "solutions/Needs-Review/walking-robot-simulation/submission-1970677082.cpp"
+  },
+  "1979374071": {
+    "submission_id": "1979374071",
+    "title": "Shortest Distance to Target String in a Circular Array",
+    "title_slug": "shortest-distance-to-target-string-in-a-circular-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1776271985,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "String"
+    ],
+    "problem_url": "https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/",
+    "path": "solutions/Needs-Review/shortest-distance-to-target-string-in-a-circular-array/submission-1979374071.cpp"
+  },
+  "972122335": {
+    "submission_id": "972122335",
+    "title": "Best Time to Buy and Sell Stock",
+    "title_slug": "best-time-to-buy-and-sell-stock",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686855791,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "problem_url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "path": "solutions/Dynamic-Programming/best-time-to-buy-and-sell-stock/submission-972122335.cpp"
+  },
+  "643788845": {
+    "submission_id": "643788845",
+    "title": "Count Primes",
+    "title_slug": "count-primes",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1645170671,
+    "primary_pattern": "Math-and-Geometry",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Math",
+      "Enumeration",
+      "Number Theory",
+      "Primality Test",
+      "Sieve Theory",
+      "Prime Number Sieve"
+    ],
+    "problem_url": "https://leetcode.com/problems/count-primes/",
+    "path": "solutions/Math-and-Geometry/count-primes/submission-643788845.cpp"
+  },
+  "973281208": {
+    "submission_id": "973281208",
+    "title": "Coin Change II",
+    "title_slug": "coin-change-ii",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1687000519,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming",
+      "Knapsack Problem",
+      "Complete Knapsack"
+    ],
+    "problem_url": "https://leetcode.com/problems/coin-change-ii/",
+    "path": "solutions/Dynamic-Programming/coin-change-ii/submission-973281208.cpp"
+  },
+  "1672440758": {
+    "submission_id": "1672440758",
+    "title": "Single Number",
+    "title_slug": "single-number",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1750580772,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Bit Manipulation"
+    ],
+    "problem_url": "https://leetcode.com/problems/single-number/",
+    "path": "solutions/Needs-Review/single-number/submission-1672440758.cpp"
+  },
+  "1672443047": {
+    "submission_id": "1672443047",
+    "title": "Single Number",
+    "title_slug": "single-number",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1750580949,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Bit Manipulation"
+    ],
+    "problem_url": "https://leetcode.com/problems/single-number/",
+    "path": "solutions/Needs-Review/single-number/submission-1672443047.cpp"
+  },
+  "966293537": {
+    "submission_id": "966293537",
+    "title": "Binary Tree Preorder Traversal",
+    "title_slug": "binary-tree-preorder-traversal",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686193490,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-preorder-traversal/submission-966293537.cpp"
+  },
+  "966672148": {
+    "submission_id": "966672148",
+    "title": "Binary Tree Preorder Traversal",
+    "title_slug": "binary-tree-preorder-traversal",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686233804,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-preorder-traversal/submission-966672148.cpp"
+  },
+  "967210397": {
+    "submission_id": "967210397",
+    "title": "Balanced Binary Tree",
+    "title_slug": "balanced-binary-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686296038,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/balanced-binary-tree/",
+    "path": "solutions/Graph-BFS-DFS/balanced-binary-tree/submission-967210397.cpp"
+  },
+  "967217635": {
+    "submission_id": "967217635",
+    "title": "Balanced Binary Tree",
+    "title_slug": "balanced-binary-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686296798,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/balanced-binary-tree/",
+    "path": "solutions/Graph-BFS-DFS/balanced-binary-tree/submission-967217635.cpp"
+  },
+  "1672373554": {
+    "submission_id": "1672373554",
+    "title": "Remove Duplicates from Sorted Array",
+    "title_slug": "remove-duplicates-from-sorted-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1750575888,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+    "path": "solutions/Two-Pointers/remove-duplicates-from-sorted-array/submission-1672373554.cpp"
+  },
+  "1672378479": {
+    "submission_id": "1672378479",
+    "title": "Remove Duplicates from Sorted Array",
+    "title_slug": "remove-duplicates-from-sorted-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1750576223,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+    "path": "solutions/Two-Pointers/remove-duplicates-from-sorted-array/submission-1672378479.cpp"
+  },
+  "678952764": {
+    "submission_id": "678952764",
+    "title": "Squares of a Sorted Array",
+    "title_slug": "squares-of-a-sorted-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1649766040,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers",
+      "Sorting"
+    ],
+    "problem_url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+    "path": "solutions/Two-Pointers/squares-of-a-sorted-array/submission-678952764.cpp"
+  },
+  "2202124047": {
+    "submission_id": "2202124047",
+    "title": "Squares of a Sorted Array",
+    "title_slug": "squares-of-a-sorted-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1795457657,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers",
+      "Sorting"
+    ],
+    "problem_url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+    "path": "solutions/Two-Pointers/squares-of-a-sorted-array/submission-2202124047.cpp"
+  },
+  "1015312585": {
+    "submission_id": "1015312585",
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "title_slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1691470693,
+    "primary_pattern": "Tree-Traversal-and-BST",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Divide and Conquer",
+      "Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+    "path": "solutions/Tree-Traversal-and-BST/construct-binary-tree-from-preorder-and-inorder-traversal/submission-1015312585.cpp"
+  },
+  "971692344": {
+    "submission_id": "971692344",
+    "title": "Unique Paths",
+    "title_slug": "unique-paths",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686812931,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Combinatorics"
+    ],
+    "problem_url": "https://leetcode.com/problems/unique-paths/",
+    "path": "solutions/Dynamic-Programming/unique-paths/submission-971692344.cpp"
+  },
+  "971700026": {
+    "submission_id": "971700026",
+    "title": "Unique Paths",
+    "title_slug": "unique-paths",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686813683,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Math",
+      "Dynamic Programming",
+      "Combinatorics"
+    ],
+    "problem_url": "https://leetcode.com/problems/unique-paths/",
+    "path": "solutions/Dynamic-Programming/unique-paths/submission-971700026.cpp"
+  },
+  "972112742": {
+    "submission_id": "972112742",
+    "title": "Wildcard Matching",
+    "title_slug": "wildcard-matching",
+    "difficulty": "Hard",
+    "language": "cpp",
+    "timestamp": 1686854874,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "String",
+      "Dynamic Programming",
+      "Greedy",
+      "Recursion"
+    ],
+    "problem_url": "https://leetcode.com/problems/wildcard-matching/",
+    "path": "solutions/Dynamic-Programming/wildcard-matching/submission-972112742.cpp"
+  },
+  "967224308": {
+    "submission_id": "967224308",
+    "title": "Diameter of Binary Tree",
+    "title_slug": "diameter-of-binary-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686297522,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree",
+      "DP on Trees"
+    ],
+    "problem_url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+    "path": "solutions/Graph-BFS-DFS/diameter-of-binary-tree/submission-967224308.cpp"
+  },
+  "967231435": {
+    "submission_id": "967231435",
+    "title": "Diameter of Binary Tree",
+    "title_slug": "diameter-of-binary-tree",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686298336,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree",
+      "DP on Trees"
+    ],
+    "problem_url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+    "path": "solutions/Graph-BFS-DFS/diameter-of-binary-tree/submission-967231435.cpp"
+  },
+  "968660381": {
+    "submission_id": "968660381",
+    "title": "Kth Smallest Element in a BST",
+    "title_slug": "kth-smallest-element-in-a-bst",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686464865,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+    "path": "solutions/Binary-Search/kth-smallest-element-in-a-bst/submission-968660381.cpp"
+  },
+  "968663584": {
+    "submission_id": "968663584",
+    "title": "Kth Smallest Element in a BST",
+    "title_slug": "kth-smallest-element-in-a-bst",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686465184,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+    "path": "solutions/Binary-Search/kth-smallest-element-in-a-bst/submission-968663584.cpp"
+  },
+  "970095444": {
+    "submission_id": "970095444",
+    "title": "Min Cost Climbing Stairs",
+    "title_slug": "min-cost-climbing-stairs",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686638716,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "problem_url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+    "path": "solutions/Dynamic-Programming/min-cost-climbing-stairs/submission-970095444.cpp"
+  },
+  "987511945": {
+    "submission_id": "987511945",
+    "title": "Next Permutation",
+    "title_slug": "next-permutation",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1688622523,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/next-permutation/",
+    "path": "solutions/Two-Pointers/next-permutation/submission-987511945.cpp"
+  },
+  "983534060": {
+    "submission_id": "983534060",
+    "title": "Middle of the Linked List",
+    "title_slug": "middle-of-the-linked-list",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1688192422,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Linked List",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "path": "solutions/Two-Pointers/middle-of-the-linked-list/submission-983534060.cpp"
+  },
+  "983539726": {
+    "submission_id": "983539726",
+    "title": "Middle of the Linked List",
+    "title_slug": "middle-of-the-linked-list",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1688193018,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Linked List",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+    "path": "solutions/Two-Pointers/middle-of-the-linked-list/submission-983539726.cpp"
+  },
+  "966300538": {
+    "submission_id": "966300538",
+    "title": "Binary Tree Inorder Traversal",
+    "title_slug": "binary-tree-inorder-traversal",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686194408,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-inorder-traversal/submission-966300538.cpp"
+  },
+  "967163476": {
+    "submission_id": "967163476",
+    "title": "Binary Tree Inorder Traversal",
+    "title_slug": "binary-tree-inorder-traversal",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686291505,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-inorder-traversal/submission-967163476.cpp"
+  },
+  "1343080188": {
+    "submission_id": "1343080188",
+    "title": "Find if Digit Game Can Be Won",
+    "title_slug": "find-if-digit-game-can-be-won",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1722695858,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Math"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-if-digit-game-can-be-won/",
+    "path": "solutions/Needs-Review/find-if-digit-game-can-be-won/submission-1343080188.cpp"
+  },
+  "971791523": {
+    "submission_id": "971791523",
+    "title": "Longest Common Subsequence",
+    "title_slug": "longest-common-subsequence",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686823692,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "String",
+      "Dynamic Programming",
+      "Longest Common Subsequence"
+    ],
+    "problem_url": "https://leetcode.com/problems/longest-common-subsequence/",
+    "path": "solutions/Dynamic-Programming/longest-common-subsequence/submission-971791523.cpp"
+  },
+  "982263831": {
+    "submission_id": "982263831",
+    "title": "Find Peak Element",
+    "title_slug": "find-peak-element",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1688034463,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-peak-element/",
+    "path": "solutions/Binary-Search/find-peak-element/submission-982263831.cpp"
+  },
+  "982277700": {
+    "submission_id": "982277700",
+    "title": "Find Peak Element",
+    "title_slug": "find-peak-element",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1688035985,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-peak-element/",
+    "path": "solutions/Binary-Search/find-peak-element/submission-982277700.cpp"
+  },
+  "1872110653": {
+    "submission_id": "1872110653",
+    "title": "N-Repeated Element in Size 2N Array",
+    "title_slug": "n-repeated-element-in-size-2n-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1767363261,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Pigeonhole Principle"
+    ],
+    "problem_url": "https://leetcode.com/problems/n-repeated-element-in-size-2n-array/",
+    "path": "solutions/Needs-Review/n-repeated-element-in-size-2n-array/submission-1872110653.cpp"
+  },
+  "1872112815": {
+    "submission_id": "1872112815",
+    "title": "N-Repeated Element in Size 2N Array",
+    "title_slug": "n-repeated-element-in-size-2n-array",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1767363396,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Pigeonhole Principle"
+    ],
+    "problem_url": "https://leetcode.com/problems/n-repeated-element-in-size-2n-array/",
+    "path": "solutions/Needs-Review/n-repeated-element-in-size-2n-array/submission-1872112815.cpp"
+  },
+  "1977436146": {
+    "submission_id": "1977436146",
+    "title": "Minimum Distance to the Target Element",
+    "title_slug": "minimum-distance-to-the-target-element",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1776093378,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array"
+    ],
+    "problem_url": "https://leetcode.com/problems/minimum-distance-to-the-target-element/",
+    "path": "solutions/Needs-Review/minimum-distance-to-the-target-element/submission-1977436146.cpp"
+  },
+  "1977445383": {
+    "submission_id": "1977445383",
+    "title": "Minimum Distance to the Target Element",
+    "title_slug": "minimum-distance-to-the-target-element",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1776094008,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array"
+    ],
+    "problem_url": "https://leetcode.com/problems/minimum-distance-to-the-target-element/",
+    "path": "solutions/Needs-Review/minimum-distance-to-the-target-element/submission-1977445383.cpp"
+  },
+  "1976564795": {
+    "submission_id": "1976564795",
+    "title": "Majority Element",
+    "title_slug": "majority-element",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1776011666,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Divide and Conquer",
+      "Sorting",
+      "Counting",
+      "Boyer–Moore Majority Vote Algorithm"
+    ],
+    "problem_url": "https://leetcode.com/problems/majority-element/",
+    "path": "solutions/Needs-Review/majority-element/submission-1976564795.cpp"
+  },
+  "1976574961": {
+    "submission_id": "1976574961",
+    "title": "Majority Element",
+    "title_slug": "majority-element",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1776012405,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table",
+      "Divide and Conquer",
+      "Sorting",
+      "Counting",
+      "Boyer–Moore Majority Vote Algorithm"
+    ],
+    "problem_url": "https://leetcode.com/problems/majority-element/",
+    "path": "solutions/Needs-Review/majority-element/submission-1976574961.cpp"
+  },
+  "973195853": {
+    "submission_id": "973195853",
+    "title": "Minimum Path Sum",
+    "title_slug": "minimum-path-sum",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686990052,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "problem_url": "https://leetcode.com/problems/minimum-path-sum/",
+    "path": "solutions/Dynamic-Programming/minimum-path-sum/submission-973195853.cpp"
+  },
+  "973211144": {
+    "submission_id": "973211144",
+    "title": "Minimum Path Sum",
+    "title_slug": "minimum-path-sum",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686991998,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "problem_url": "https://leetcode.com/problems/minimum-path-sum/",
+    "path": "solutions/Dynamic-Programming/minimum-path-sum/submission-973211144.cpp"
+  },
+  "971979041": {
+    "submission_id": "971979041",
+    "title": "Edit Distance",
+    "title_slug": "edit-distance",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686843178,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "String",
+      "Dynamic Programming"
+    ],
+    "problem_url": "https://leetcode.com/problems/edit-distance/",
+    "path": "solutions/Dynamic-Programming/edit-distance/submission-971979041.cpp"
+  },
+  "967931542": {
+    "submission_id": "967931542",
+    "title": "Binary Tree Right Side View",
+    "title_slug": "binary-tree-right-side-view",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686389762,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-right-side-view/submission-967931542.cpp"
+  },
+  "967935526": {
+    "submission_id": "967935526",
+    "title": "Binary Tree Right Side View",
+    "title_slug": "binary-tree-right-side-view",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686390251,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-right-side-view/submission-967935526.cpp"
+  },
+  "1973868194": {
+    "submission_id": "1973868194",
+    "title": "Rotate String",
+    "title_slug": "rotate-string",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1775759768,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "String",
+      "String Matching"
+    ],
+    "problem_url": "https://leetcode.com/problems/rotate-string/",
+    "path": "solutions/Needs-Review/rotate-string/submission-1973868194.cpp"
+  },
+  "680670529": {
+    "submission_id": "680670529",
+    "title": "Reverse String",
+    "title_slug": "reverse-string",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1650000841,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Two Pointers",
+      "String"
+    ],
+    "problem_url": "https://leetcode.com/problems/reverse-string/",
+    "path": "solutions/Two-Pointers/reverse-string/submission-680670529.cpp"
+  },
+  "680671699": {
+    "submission_id": "680671699",
+    "title": "Reverse String",
+    "title_slug": "reverse-string",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1650000971,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Two Pointers",
+      "String"
+    ],
+    "problem_url": "https://leetcode.com/problems/reverse-string/",
+    "path": "solutions/Two-Pointers/reverse-string/submission-680671699.cpp"
+  },
+  "989224790": {
+    "submission_id": "989224790",
+    "title": "Reverse String",
+    "title_slug": "reverse-string",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1688813514,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Two Pointers",
+      "String"
+    ],
+    "problem_url": "https://leetcode.com/problems/reverse-string/",
+    "path": "solutions/Two-Pointers/reverse-string/submission-989224790.cpp"
+  },
+  "1972531869": {
+    "submission_id": "1972531869",
+    "title": "XOR After Range Multiplication Queries I",
+    "title_slug": "xor-after-range-multiplication-queries-i",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1775649721,
+    "primary_pattern": "Prefix-Sum-and-Difference-Array",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Divide and Conquer",
+      "Simulation",
+      "Prefix Sum"
+    ],
+    "problem_url": "https://leetcode.com/problems/xor-after-range-multiplication-queries-i/",
+    "path": "solutions/Prefix-Sum-and-Difference-Array/xor-after-range-multiplication-queries-i/submission-1972531869.cpp"
+  },
+  "971917291": {
+    "submission_id": "971917291",
+    "title": "Distinct Subsequences",
+    "title_slug": "distinct-subsequences",
+    "difficulty": "Hard",
+    "language": "cpp",
+    "timestamp": 1686837373,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "String",
+      "Dynamic Programming"
+    ],
+    "problem_url": "https://leetcode.com/problems/distinct-subsequences/",
+    "path": "solutions/Dynamic-Programming/distinct-subsequences/submission-971917291.cpp"
+  },
+  "971922504": {
+    "submission_id": "971922504",
+    "title": "Distinct Subsequences",
+    "title_slug": "distinct-subsequences",
+    "difficulty": "Hard",
+    "language": "cpp",
+    "timestamp": 1686837880,
+    "primary_pattern": "Dynamic-Programming",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "String",
+      "Dynamic Programming"
+    ],
+    "problem_url": "https://leetcode.com/problems/distinct-subsequences/",
+    "path": "solutions/Dynamic-Programming/distinct-subsequences/submission-971922504.cpp"
+  },
+  "966301999": {
+    "submission_id": "966301999",
+    "title": "Binary Tree Postorder Traversal",
+    "title_slug": "binary-tree-postorder-traversal",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686194596,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-postorder-traversal/submission-966301999.cpp"
+  },
+  "967174274": {
+    "submission_id": "967174274",
+    "title": "Binary Tree Postorder Traversal",
+    "title_slug": "binary-tree-postorder-traversal",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686292516,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-postorder-traversal/submission-967174274.cpp"
+  },
+  "967183670": {
+    "submission_id": "967183670",
+    "title": "Binary Tree Postorder Traversal",
+    "title_slug": "binary-tree-postorder-traversal",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1686293417,
+    "primary_pattern": "Graph-BFS-DFS",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+    "path": "solutions/Graph-BFS-DFS/binary-tree-postorder-traversal/submission-967183670.cpp"
+  },
+  "1009483258": {
+    "submission_id": "1009483258",
+    "title": "Move Zeroes",
+    "title_slug": "move-zeroes",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1690903209,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/move-zeroes/",
+    "path": "solutions/Two-Pointers/move-zeroes/submission-1009483258.cpp"
+  },
+  "1672394211": {
+    "submission_id": "1672394211",
+    "title": "Move Zeroes",
+    "title_slug": "move-zeroes",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1750577292,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/move-zeroes/",
+    "path": "solutions/Two-Pointers/move-zeroes/submission-1672394211.cpp"
+  },
+  "1672403702": {
+    "submission_id": "1672403702",
+    "title": "Move Zeroes",
+    "title_slug": "move-zeroes",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1750577947,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers"
+    ],
+    "problem_url": "https://leetcode.com/problems/move-zeroes/",
+    "path": "solutions/Two-Pointers/move-zeroes/submission-1672403702.cpp"
+  },
+  "1018740631": {
+    "submission_id": "1018740631",
+    "title": "Rising Temperature",
+    "title_slug": "rising-temperature",
+    "difficulty": "Easy",
+    "language": "mysql",
+    "timestamp": 1691784457,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Database"
+    ],
+    "problem_url": "https://leetcode.com/problems/rising-temperature/",
+    "path": "solutions/Needs-Review/rising-temperature/submission-1018740631.sql"
+  },
+  "653557844": {
+    "submission_id": "653557844",
+    "title": "Two Sum",
+    "title_slug": "two-sum",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1646452726,
+    "primary_pattern": "Arrays-and-Hashing",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table"
+    ],
+    "problem_url": "https://leetcode.com/problems/two-sum/",
+    "path": "solutions/Arrays-and-Hashing/two-sum/submission-653557844.cpp"
+  },
+  "655212024": {
+    "submission_id": "655212024",
+    "title": "Two Sum",
+    "title_slug": "two-sum",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1646665416,
+    "primary_pattern": "Arrays-and-Hashing",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table"
+    ],
+    "problem_url": "https://leetcode.com/problems/two-sum/",
+    "path": "solutions/Arrays-and-Hashing/two-sum/submission-655212024.cpp"
+  },
+  "855493279": {
+    "submission_id": "855493279",
+    "title": "Two Sum",
+    "title_slug": "two-sum",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1670319106,
+    "primary_pattern": "Arrays-and-Hashing",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Hash Table"
+    ],
+    "problem_url": "https://leetcode.com/problems/two-sum/",
+    "path": "solutions/Arrays-and-Hashing/two-sum/submission-855493279.cpp"
+  },
+  "968688477": {
+    "submission_id": "968688477",
+    "title": "Validate Binary Search Tree",
+    "title_slug": "validate-binary-search-tree",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1686467681,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "problem_url": "https://leetcode.com/problems/validate-binary-search-tree/",
+    "path": "solutions/Binary-Search/validate-binary-search-tree/submission-968688477.cpp"
+  },
+  "564032451": {
+    "submission_id": "564032451",
+    "title": "Find the Duplicate Number",
+    "title_slug": "find-the-duplicate-number",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1633099731,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers",
+      "Binary Search",
+      "Bit Manipulation",
+      "Pigeonhole Principle",
+      "Floyd's Cycle Finding Algorithm"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-the-duplicate-number/",
+    "path": "solutions/Two-Pointers/find-the-duplicate-number/submission-564032451.cpp"
+  },
+  "1010082968": {
+    "submission_id": "1010082968",
+    "title": "Find the Duplicate Number",
+    "title_slug": "find-the-duplicate-number",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1690963332,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers",
+      "Binary Search",
+      "Bit Manipulation",
+      "Pigeonhole Principle",
+      "Floyd's Cycle Finding Algorithm"
+    ],
+    "problem_url": "https://leetcode.com/problems/find-the-duplicate-number/",
+    "path": "solutions/Two-Pointers/find-the-duplicate-number/submission-1010082968.cpp"
+  }
+}
