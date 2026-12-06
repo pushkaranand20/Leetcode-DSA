@@ -197,7 +197,7 @@ def openai_http_error_message(response):
     except (ValueError, TypeError):
         message = ""
     if not message:
-        message = re.sub(r"\\s+", " ", response.text or "").strip()
+        message = re.sub(r"\s+", " ", response.text or "").strip()
     message = re.sub(r"sk-[A-Za-z0-9_-]{10,}", "[REDACTED]", message)
     return "HTTP " + str(response.status_code) + " - " + (message[:350] or "No error details returned")
 
