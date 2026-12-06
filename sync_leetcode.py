@@ -198,6 +198,7 @@ def openai_http_error_message(response):
         message = ""
     if not message:
         message = re.sub(r"\\s+", " ", response.text or "").strip()
+    message = re.sub(r"sk-[A-Za-z0-9_-]{10,}", "[REDACTED]", message)
     return "HTTP " + str(response.status_code) + " - " + (message[:350] or "No error details returned")
 
 
@@ -245,6 +246,14 @@ def classify(title, statement, code, tags):
                 }, timeout=60,
             )
             if response.status_code not in (429, 500, 502, 503, 504):
+                break
+            # A quota/billing 429 is not transient; retrying cannot resolve it.
+            try:
+                api_error = response.json().get("error", {})
+                api_error_code = api_error.get("code") if isinstance(api_error, dict) else None
+            except (ValueError, TypeError, AttributeError):
+                api_error_code = None
+            if api_error_code == "insufficient_quota":
                 break
             if attempt < 2:
                 retry_after = response.headers.get("Retry-After", "")
