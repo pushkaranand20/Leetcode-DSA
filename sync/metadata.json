@@ -2402,5 +2402,97 @@
     ],
     "problem_url": "https://leetcode.com/problems/climbing-stairs/",
     "path": "solutions/Dynamic-Programming/climbing-stairs/submission-970058595.cpp"
+  },
+  "2211785998": {
+    "submission_id": "2211785998",
+    "title": "Search Insert Position",
+    "title_slug": "search-insert-position",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1796669927,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search"
+    ],
+    "problem_url": "https://leetcode.com/problems/search-insert-position/",
+    "path": "solutions/Binary-Search/search-insert-position/submission-2211785998.cpp"
+  },
+  "2211757448": {
+    "submission_id": "2211757448",
+    "title": "Maximize Expression of Three Elements",
+    "title_slug": "maximize-expression-of-three-elements",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1796667282,
+    "primary_pattern": "Greedy",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Greedy",
+      "Sorting",
+      "Enumeration"
+    ],
+    "problem_url": "https://leetcode.com/problems/maximize-expression-of-three-elements/",
+    "path": "solutions/Greedy/maximize-expression-of-three-elements/submission-2211757448.cpp"
+  },
+  "2211793888": {
+    "submission_id": "2211793888",
+    "title": "Fizz Buzz",
+    "title_slug": "fizz-buzz",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1796670839,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Math",
+      "String",
+      "Simulation"
+    ],
+    "problem_url": "https://leetcode.com/problems/fizz-buzz/",
+    "path": "solutions/Needs-Review/fizz-buzz/submission-2211793888.cpp"
+  },
+  "2211771045": {
+    "submission_id": "2211771045",
+    "title": "Length of Last Word",
+    "title_slug": "length-of-last-word",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1796668371,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "String"
+    ],
+    "problem_url": "https://leetcode.com/problems/length-of-last-word/",
+    "path": "solutions/Needs-Review/length-of-last-word/submission-2211771045.cpp"
+  },
+  "2211784673": {
+    "submission_id": "2211784673",
+    "title": "First Bad Version",
+    "title_slug": "first-bad-version",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1796669771,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Binary Search",
+      "Interactive"
+    ],
+    "problem_url": "https://leetcode.com/problems/first-bad-version/",
+    "path": "solutions/Binary-Search/first-bad-version/submission-2211784673.cpp"
   }
 }

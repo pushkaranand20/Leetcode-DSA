@@ -41,6 +41,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Find Peak Element](https://leetcode.com/problems/find-peak-element/) — Medium | [cpp](solutions/Binary-Search/find-peak-element/submission-982263831.cpp) | confidence 0.35
 - [Find Peak Element](https://leetcode.com/problems/find-peak-element/) — Medium | [cpp](solutions/Binary-Search/find-peak-element/submission-982277700.cpp) | confidence 0.35
 - [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) — Easy | [cpp](solutions/Binary-Search/find-smallest-letter-greater-than-target/submission-981634273.cpp) | confidence 0.35
+- [First Bad Version](https://leetcode.com/problems/first-bad-version/) — Easy | [cpp](solutions/Binary-Search/first-bad-version/submission-2211784673.cpp) | confidence 0.35
 - [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) — Medium | [cpp](solutions/Binary-Search/insert-into-a-binary-search-tree/submission-968259897.cpp) | confidence 0.35
 - [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) — Medium | [cpp](solutions/Binary-Search/kth-smallest-element-in-a-bst/submission-968660381.cpp) | confidence 0.35
 - [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) — Medium | [cpp](solutions/Binary-Search/kth-smallest-element-in-a-bst/submission-968663584.cpp) | confidence 0.35
@@ -50,6 +51,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) — Medium | [cpp](solutions/Binary-Search/search-a-2d-matrix/submission-987587434.cpp) | confidence 0.35
 - [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) — Easy | [cpp](solutions/Binary-Search/search-in-a-binary-search-tree/submission-968030893.cpp) | confidence 0.35
 - [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) — Medium | [cpp](solutions/Binary-Search/search-in-rotated-sorted-array/submission-981498721.cpp) | confidence 0.35
+- [Search Insert Position](https://leetcode.com/problems/search-insert-position/) — Easy | [cpp](solutions/Binary-Search/search-insert-position/submission-2211785998.cpp) | confidence 0.35
 - [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) — Medium | [cpp](solutions/Binary-Search/validate-binary-search-tree/submission-968688477.cpp) | confidence 0.35
 
 ## Monotonic Stack and Queue
@@ -76,6 +78,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 
 - [Buy Two Chocolates](https://leetcode.com/problems/buy-two-chocolates/) — Easy | [cpp](solutions/Greedy/buy-two-chocolates/submission-1978474239.cpp) | confidence 0.35
 - [Largest Odd Number in String](https://leetcode.com/problems/largest-odd-number-in-string/) — Easy | [cpp](solutions/Greedy/largest-odd-number-in-string/submission-1972941608.cpp) | confidence 0.35
+- [Maximize Expression of Three Elements](https://leetcode.com/problems/maximize-expression-of-three-elements/) — Easy | [cpp](solutions/Greedy/maximize-expression-of-three-elements/submission-2211757448.cpp) | confidence 0.35
 - [Maximum Total Subarray Value I](https://leetcode.com/problems/maximum-total-subarray-value-i/) — Medium | [cpp](solutions/Greedy/maximum-total-subarray-value-i/submission-2027743775.cpp) | confidence 0.35
 
 ## Graph BFS DFS
@@ -148,8 +151,10 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) — Easy | [mysql](solutions/Needs-Review/find-customer-referee/submission-1018663098.sql) | confidence 0.0
 - [Find if Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won/) — Easy | [cpp](solutions/Needs-Review/find-if-digit-game-can-be-won/submission-1343080188.cpp) | confidence 0.0
 - [Find the Difference](https://leetcode.com/problems/find-the-difference/) — Easy | [cpp](solutions/Needs-Review/find-the-difference/submission-530185031.cpp) | confidence 0.0
+- [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) — Easy | [cpp](solutions/Needs-Review/fizz-buzz/submission-2211793888.cpp) | confidence 0.0
 - [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) — Easy | [cpp](solutions/Needs-Review/how-many-numbers-are-smaller-than-the-current-number/submission-528619097.cpp) | confidence 0.0
 - [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) — Easy | [mysql](solutions/Needs-Review/invalid-tweets/submission-1018727022.sql) | confidence 0.0
+- [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) — Easy | [cpp](solutions/Needs-Review/length-of-last-word/submission-2211771045.cpp) | confidence 0.0
 - [Majority Element](https://leetcode.com/problems/majority-element/) — Easy | [cpp](solutions/Needs-Review/majority-element/submission-1976564795.cpp) | confidence 0.0
 - [Majority Element](https://leetcode.com/problems/majority-element/) — Easy | [cpp](solutions/Needs-Review/majority-element/submission-1976574961.cpp) | confidence 0.0
 - [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) — Easy | [cpp](solutions/Needs-Review/max-consecutive-ones/submission-1672436196.cpp) | confidence 0.0
@@ -174,7 +179,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) — Easy | [cpp](solutions/Needs-Review/subtract-the-product-and-sum-of-digits-of-an-integer/submission-527108051.cpp) | confidence 0.0
 - [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) — Medium | [cpp](solutions/Needs-Review/walking-robot-simulation/submission-1970677082.cpp) | confidence 0.0
 
-Tracked accepted submissions: **126**
+Tracked accepted submissions: **131**
 
 Ambiguous classifications are placed in solutions/Needs-Review/. Each accepted attempt is retained by submission ID; existing files are not overwritten.
 
