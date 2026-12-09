@@ -2494,5 +2494,23 @@
     ],
     "problem_url": "https://leetcode.com/problems/first-bad-version/",
     "path": "solutions/Binary-Search/first-bad-version/submission-2211784673.cpp"
+  },
+  "2212343772": {
+    "submission_id": "2212343772",
+    "title": "Remove All Adjacent Duplicates In String",
+    "title_slug": "remove-all-adjacent-duplicates-in-string",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1796734886,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "String",
+      "Stack"
+    ],
+    "problem_url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+    "path": "solutions/Needs-Review/remove-all-adjacent-duplicates-in-string/submission-2212343772.cpp"
   }
 }

@@ -169,6 +169,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Pow(x, n)](https://leetcode.com/problems/powx-n/) — Medium | [cpp](solutions/Needs-Review/powx-n/submission-1005137809.cpp) | confidence 0.0
 - [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) — Easy | [mysql](solutions/Needs-Review/product-sales-analysis-i/submission-1018730485.sql) | confidence 0.0
 - [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) — Easy | [mysql](solutions/Needs-Review/recyclable-and-low-fat-products/submission-1018660104.sql) | confidence 0.0
+- [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) — Easy | [cpp](solutions/Needs-Review/remove-all-adjacent-duplicates-in-string/submission-2212343772.cpp) | confidence 0.0
 - [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) — Easy | [mysql](solutions/Needs-Review/replace-employee-id-with-the-unique-identifier/submission-1018728522.sql) | confidence 0.0
 - [Rising Temperature](https://leetcode.com/problems/rising-temperature/) — Easy | [mysql](solutions/Needs-Review/rising-temperature/submission-1018740631.sql) | confidence 0.0
 - [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) — Easy | [cpp](solutions/Needs-Review/robot-return-to-origin/submission-1969720600.cpp) | confidence 0.0
@@ -179,7 +180,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) — Easy | [cpp](solutions/Needs-Review/subtract-the-product-and-sum-of-digits-of-an-integer/submission-527108051.cpp) | confidence 0.0
 - [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) — Medium | [cpp](solutions/Needs-Review/walking-robot-simulation/submission-1970677082.cpp) | confidence 0.0
 
-Tracked accepted submissions: **131**
+Tracked accepted submissions: **132**
 
 Ambiguous classifications are placed in solutions/Needs-Review/. Each accepted attempt is retained by submission ID; existing files are not overwritten.
 
