@@ -2512,5 +2512,26 @@
     ],
     "problem_url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
     "path": "solutions/Needs-Review/remove-all-adjacent-duplicates-in-string/submission-2212343772.cpp"
+  },
+  "2215011213": {
+    "submission_id": "2215011213",
+    "title": "Sort Colors",
+    "title_slug": "sort-colors",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1797020973,
+    "primary_pattern": "Two-Pointers",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Two Pointers",
+      "Sorting",
+      "Quicksort",
+      "Bubble Sort"
+    ],
+    "problem_url": "https://leetcode.com/problems/sort-colors/",
+    "path": "solutions/Two-Pointers/sort-colors/submission-2215011213.cpp"
   }
 }
