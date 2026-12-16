@@ -2533,5 +2533,44 @@
     ],
     "problem_url": "https://leetcode.com/problems/sort-colors/",
     "path": "solutions/Two-Pointers/sort-colors/submission-2215011213.cpp"
+  },
+  "2218538032": {
+    "submission_id": "2218538032",
+    "title": "Ransom Note",
+    "title_slug": "ransom-note",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1797436493,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "problem_url": "https://leetcode.com/problems/ransom-note/",
+    "path": "solutions/Needs-Review/ransom-note/submission-2218538032.cpp"
+  },
+  "2218534223": {
+    "submission_id": "2218534223",
+    "title": "First Unique Character in a String",
+    "title_slug": "first-unique-character-in-a-string",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1797436191,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Hash Table",
+      "String",
+      "Queue",
+      "Counting"
+    ],
+    "problem_url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+    "path": "solutions/Needs-Review/first-unique-character-in-a-string/submission-2218534223.cpp"
   }
 }

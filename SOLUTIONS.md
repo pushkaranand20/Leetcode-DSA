@@ -152,6 +152,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) — Easy | [mysql](solutions/Needs-Review/find-customer-referee/submission-1018663098.sql) | confidence 0.0
 - [Find if Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won/) — Easy | [cpp](solutions/Needs-Review/find-if-digit-game-can-be-won/submission-1343080188.cpp) | confidence 0.0
 - [Find the Difference](https://leetcode.com/problems/find-the-difference/) — Easy | [cpp](solutions/Needs-Review/find-the-difference/submission-530185031.cpp) | confidence 0.0
+- [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) — Easy | [cpp](solutions/Needs-Review/first-unique-character-in-a-string/submission-2218534223.cpp) | confidence 0.0
 - [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) — Easy | [cpp](solutions/Needs-Review/fizz-buzz/submission-2211793888.cpp) | confidence 0.0
 - [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) — Easy | [cpp](solutions/Needs-Review/how-many-numbers-are-smaller-than-the-current-number/submission-528619097.cpp) | confidence 0.0
 - [Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) — Easy | [mysql](solutions/Needs-Review/invalid-tweets/submission-1018727022.sql) | confidence 0.0
@@ -169,6 +170,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Plus One](https://leetcode.com/problems/plus-one/) — Easy | [cpp](solutions/Needs-Review/plus-one/submission-1871211545.cpp) | confidence 0.0
 - [Pow(x, n)](https://leetcode.com/problems/powx-n/) — Medium | [cpp](solutions/Needs-Review/powx-n/submission-1005137809.cpp) | confidence 0.0
 - [Product Sales Analysis I](https://leetcode.com/problems/product-sales-analysis-i/) — Easy | [mysql](solutions/Needs-Review/product-sales-analysis-i/submission-1018730485.sql) | confidence 0.0
+- [Ransom Note](https://leetcode.com/problems/ransom-note/) — Easy | [cpp](solutions/Needs-Review/ransom-note/submission-2218538032.cpp) | confidence 0.0
 - [Recyclable and Low Fat Products](https://leetcode.com/problems/recyclable-and-low-fat-products/) — Easy | [mysql](solutions/Needs-Review/recyclable-and-low-fat-products/submission-1018660104.sql) | confidence 0.0
 - [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) — Easy | [cpp](solutions/Needs-Review/remove-all-adjacent-duplicates-in-string/submission-2212343772.cpp) | confidence 0.0
 - [Replace Employee ID With The Unique Identifier](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/) — Easy | [mysql](solutions/Needs-Review/replace-employee-id-with-the-unique-identifier/submission-1018728522.sql) | confidence 0.0
@@ -181,7 +183,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) — Easy | [cpp](solutions/Needs-Review/subtract-the-product-and-sum-of-digits-of-an-integer/submission-527108051.cpp) | confidence 0.0
 - [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) — Medium | [cpp](solutions/Needs-Review/walking-robot-simulation/submission-1970677082.cpp) | confidence 0.0
 
-Tracked accepted submissions: **133**
+Tracked accepted submissions: **135**
 
 Ambiguous classifications are placed in solutions/Needs-Review/. Each accepted attempt is retained by submission ID; existing files are not overwritten.
 
