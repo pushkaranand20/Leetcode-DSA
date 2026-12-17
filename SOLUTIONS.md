@@ -79,6 +79,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 
 - [Buy Two Chocolates](https://leetcode.com/problems/buy-two-chocolates/) — Easy | [cpp](solutions/Greedy/buy-two-chocolates/submission-1978474239.cpp) | confidence 0.35
 - [Largest Odd Number in String](https://leetcode.com/problems/largest-odd-number-in-string/) — Easy | [cpp](solutions/Greedy/largest-odd-number-in-string/submission-1972941608.cpp) | confidence 0.35
+- [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) — Easy | [cpp](solutions/Greedy/longest-palindrome/submission-2219219190.cpp) | confidence 0.35
 - [Maximize Expression of Three Elements](https://leetcode.com/problems/maximize-expression-of-three-elements/) — Easy | [cpp](solutions/Greedy/maximize-expression-of-three-elements/submission-2211757448.cpp) | confidence 0.35
 - [Maximum Total Subarray Value I](https://leetcode.com/problems/maximum-total-subarray-value-i/) — Medium | [cpp](solutions/Greedy/maximum-total-subarray-value-i/submission-2027743775.cpp) | confidence 0.35
 
@@ -160,6 +161,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Majority Element](https://leetcode.com/problems/majority-element/) — Easy | [cpp](solutions/Needs-Review/majority-element/submission-1976564795.cpp) | confidence 0.0
 - [Majority Element](https://leetcode.com/problems/majority-element/) — Easy | [cpp](solutions/Needs-Review/majority-element/submission-1976574961.cpp) | confidence 0.0
 - [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) — Easy | [cpp](solutions/Needs-Review/max-consecutive-ones/submission-1672436196.cpp) | confidence 0.0
+- [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) — Easy | [cpp](solutions/Needs-Review/maximum-number-of-balloons/submission-2219210401.cpp) | confidence 0.0
 - [Minimum Distance Between Three Equal Elements I](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/) — Easy | [cpp](solutions/Needs-Review/minimum-distance-between-three-equal-elements-i/submission-1974578638.cpp) | confidence 0.0
 - [Minimum Distance Between Three Equal Elements II](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/) — Medium | [cpp](solutions/Needs-Review/minimum-distance-between-three-equal-elements-ii/submission-1975171049.cpp) | confidence 0.0
 - [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) — Easy | [cpp](solutions/Needs-Review/minimum-distance-to-the-target-element/submission-1977436146.cpp) | confidence 0.0
@@ -183,7 +185,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) — Easy | [cpp](solutions/Needs-Review/subtract-the-product-and-sum-of-digits-of-an-integer/submission-527108051.cpp) | confidence 0.0
 - [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) — Medium | [cpp](solutions/Needs-Review/walking-robot-simulation/submission-1970677082.cpp) | confidence 0.0
 
-Tracked accepted submissions: **135**
+Tracked accepted submissions: **137**
 
 Ambiguous classifications are placed in solutions/Needs-Review/. Each accepted attempt is retained by submission ID; existing files are not overwritten.
 

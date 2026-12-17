@@ -2572,5 +2572,43 @@
     ],
     "problem_url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
     "path": "solutions/Needs-Review/first-unique-character-in-a-string/submission-2218534223.cpp"
+  },
+  "2219210401": {
+    "submission_id": "2219210401",
+    "title": "Maximum Number of Balloons",
+    "title_slug": "maximum-number-of-balloons",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1797517915,
+    "primary_pattern": "Needs-Review",
+    "secondary_patterns": [],
+    "confidence": 0.0,
+    "classification_reason": "No reliable rule-based match.",
+    "leetcode_tags": [
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "problem_url": "https://leetcode.com/problems/maximum-number-of-balloons/",
+    "path": "solutions/Needs-Review/maximum-number-of-balloons/submission-2219210401.cpp"
+  },
+  "2219219190": {
+    "submission_id": "2219219190",
+    "title": "Longest Palindrome",
+    "title_slug": "longest-palindrome",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1797518733,
+    "primary_pattern": "Greedy",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Hash Table",
+      "String",
+      "Greedy"
+    ],
+    "problem_url": "https://leetcode.com/problems/longest-palindrome/",
+    "path": "solutions/Greedy/longest-palindrome/submission-2219219190.cpp"
   }
 }
