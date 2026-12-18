@@ -32,6 +32,10 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) — Easy | [cpp](solutions/Two-Pointers/squares-of-a-sorted-array/submission-2202124047.cpp) | confidence 0.35
 - [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) — Easy | [cpp](solutions/Two-Pointers/two-sum-iv-input-is-a-bst/submission-969591904.cpp) | confidence 0.35
 
+## Sliding Window
+
+- [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Medium | [cpp](solutions/Sliding-Window/longest-substring-without-repeating-characters/submission-2220026405.cpp) | confidence 0.35
+
 ## Prefix Sum and Difference Array
 
 - [XOR After Range Multiplication Queries I](https://leetcode.com/problems/xor-after-range-multiplication-queries-i/) — Medium | [cpp](solutions/Prefix-Sum-and-Difference-Array/xor-after-range-multiplication-queries-i/submission-1972531869.cpp) | confidence 0.35
@@ -185,7 +189,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) — Easy | [cpp](solutions/Needs-Review/subtract-the-product-and-sum-of-digits-of-an-integer/submission-527108051.cpp) | confidence 0.0
 - [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) — Medium | [cpp](solutions/Needs-Review/walking-robot-simulation/submission-1970677082.cpp) | confidence 0.0
 
-Tracked accepted submissions: **137**
+Tracked accepted submissions: **138**
 
 Ambiguous classifications are placed in solutions/Needs-Review/. Each accepted attempt is retained by submission ID; existing files are not overwritten.
 

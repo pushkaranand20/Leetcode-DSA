@@ -2610,5 +2610,24 @@
     ],
     "problem_url": "https://leetcode.com/problems/longest-palindrome/",
     "path": "solutions/Greedy/longest-palindrome/submission-2219219190.cpp"
+  },
+  "2220026405": {
+    "submission_id": "2220026405",
+    "title": "Longest Substring Without Repeating Characters",
+    "title_slug": "longest-substring-without-repeating-characters",
+    "difficulty": "Medium",
+    "language": "cpp",
+    "timestamp": 1797617394,
+    "primary_pattern": "Sliding-Window",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ],
+    "problem_url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "path": "solutions/Sliding-Window/longest-substring-without-repeating-characters/submission-2220026405.cpp"
   }
 }
