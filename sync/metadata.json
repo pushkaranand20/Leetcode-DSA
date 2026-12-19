@@ -2629,5 +2629,23 @@
     ],
     "problem_url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
     "path": "solutions/Sliding-Window/longest-substring-without-repeating-characters/submission-2220026405.cpp"
+  },
+  "2220696208": {
+    "submission_id": "2220696208",
+    "title": "Binary Search",
+    "title_slug": "binary-search",
+    "difficulty": "Easy",
+    "language": "cpp",
+    "timestamp": 1797701059,
+    "primary_pattern": "Binary-Search",
+    "secondary_patterns": [],
+    "confidence": 0.35,
+    "classification_reason": "Rule-based keyword fallback; verify against implementation.",
+    "leetcode_tags": [
+      "Array",
+      "Binary Search"
+    ],
+    "problem_url": "https://leetcode.com/problems/binary-search/",
+    "path": "solutions/Binary-Search/binary-search/submission-2220696208.cpp"
   }
 }

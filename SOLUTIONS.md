@@ -42,6 +42,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 
 ## Binary Search
 
+- [Binary Search](https://leetcode.com/problems/binary-search/) — Easy | [cpp](solutions/Binary-Search/binary-search/submission-2220696208.cpp) | confidence 0.35
 - [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) — Medium | [cpp](solutions/Binary-Search/binary-search-tree-iterator/submission-969506340.cpp) | confidence 0.35
 - [Find Peak Element](https://leetcode.com/problems/find-peak-element/) — Medium | [cpp](solutions/Binary-Search/find-peak-element/submission-982263831.cpp) | confidence 0.35
 - [Find Peak Element](https://leetcode.com/problems/find-peak-element/) — Medium | [cpp](solutions/Binary-Search/find-peak-element/submission-982277700.cpp) | confidence 0.35
@@ -189,7 +190,7 @@ Patterns are inferred from each problem statement and submitted source code; Lee
 - [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) — Easy | [cpp](solutions/Needs-Review/subtract-the-product-and-sum-of-digits-of-an-integer/submission-527108051.cpp) | confidence 0.0
 - [Walking Robot Simulation](https://leetcode.com/problems/walking-robot-simulation/) — Medium | [cpp](solutions/Needs-Review/walking-robot-simulation/submission-1970677082.cpp) | confidence 0.0
 
-Tracked accepted submissions: **138**
+Tracked accepted submissions: **139**
 
 Ambiguous classifications are placed in solutions/Needs-Review/. Each accepted attempt is retained by submission ID; existing files are not overwritten.
 
